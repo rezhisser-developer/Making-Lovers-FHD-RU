@@ -2,6 +2,10 @@
 
 **Полный русский перевод Making*Lovers CN Edition (Steam, AppID 2510810): основная история, H-сцены, оба After Story, выборы, имена и интерфейс.**
 
+> **18+.** Игра и патч предназначены для взрослой аудитории: в сюжете есть
+> откровенные сцены. В этом репозитории нет порнографических изображений или
+> полной игры — только код установщика, документация и текстовый патч.
+
 [![Последний релиз](https://img.shields.io/github/v/release/Rezhisser/Making-Lovers-FHD-RU?label=release)](https://github.com/Rezhisser/Making-Lovers-FHD-RU/releases/latest)
 ![Версия](https://img.shields.io/badge/версия-v1.1-blue)
 ![Платформа](https://img.shields.io/badge/Windows-10%2F11-lightgrey)
