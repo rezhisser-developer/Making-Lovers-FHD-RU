@@ -1,0 +1,17 @@
+# Release archive is attached to GitHub Releases, not committed.
+dist/*.zip
+dist/*.7z
+
+# Local test/build artifacts
+backup/
+*.ru_original
+*.ru_before_*
+_local/
+*.log
+*.tmp
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

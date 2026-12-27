@@ -1,0 +1,55 @@
+name: Сообщение об ошибке
+description: Ошибка перевода, установки или запуска
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за отчёт! Не прикладывайте файлы игры и личные данные.
+        Перед публикацией Player.log проверьте, нет ли в нём имени пользователя Windows.
+  - type: input
+    id: version
+    attributes:
+      label: Версия патча
+      placeholder: "v1.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Где проблема?
+      options:
+        - Установка / запуск
+        - Основная история
+        - After Story Vol.1
+        - After Story Vol.2
+        - H-сцена
+        - Интерфейс
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Что случилось?
+      description: Опишите шаги воспроизведения и что вы ожидали увидеть.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Player.log и скриншот
+      description: "Файл: %USERPROFILE%\\AppData\\LocalLow\\HikariField\\MakingLovers\\Player.log. Можно перетащить сюда скриншот."
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Проверки
+      options:
+        - label: Игра запущена через библиотеку Steam
+          required: true
+        - label: Установлен официальный патч HIKARI FIELD (240422 + 240503)
+          required: true
+        - label: Используется Making*Lovers CN Edition (AppID 2510810), а не другая версия
+          required: true
