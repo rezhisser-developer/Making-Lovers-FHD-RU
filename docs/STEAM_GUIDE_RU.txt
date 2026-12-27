@@ -1,4 +1,4 @@
-﻿НАЗВАНИЕ РУКОВОДСТВА:
+НАЗВАНИЕ РУКОВОДСТВА:
 Русская локализация Making*Lovers FHD — v1.1 (основная история + After Story)
 
 КРАТКОЕ ОПИСАНИЕ:
@@ -36,10 +36,10 @@ After Story (Super Sweet After Story Vol.1 и Vol.2).
 Официальные архивы распространяет HIKARI FIELD; в русский архив они не входят.
 
 СКАЧАТЬ РУССКИЙ ПАТЧ v1.1
-https://github.com/Rezhisser/Making-Lovers-FHD-RU/releases/latest
+https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/releases/latest
 Страница релиза с архивом Making_Lovers_RU_Patch_v1.1.zip, контрольными
 суммами и описанием изменений. Там же ссылка на исходный репозиторий:
-https://github.com/Rezhisser/Making-Lovers-FHD-RU
+https://github.com/rezhisser-developer/Making-Lovers-FHD-RU
 Размер архива: около 20,5 МБ.
 
 УСТАНОВКА РУССКОГО ПЕРЕВОДА

@@ -1,12 +1,14 @@
 # Публикация на GitHub — шпаргалка для Rezhisser
 
+GitHub-аккаунт: `rezhisser-developer` (автор/отображаемое имя — Rezhisser).
+
 Локальный репозиторий уже создан и закоммичен:
 `E:\перевод\Rezhisser-MakingLovers-FHD-RU` (ветка `main`).
 В нём нет тяжёлых DLL: они лежат только в релизном архиве, а архив — в
 игнорируемой git папке `dist\`.
 
 Рекомендуемое имя публичного репозитория:
-**`Rezhisser/Making-Lovers-FHD-RU`**.
+**`rezhisser-developer/Making-Lovers-FHD-RU`**.
 Все ссылки в README и руководстве Steam уже рассчитаны на него. Если вы создадите
 репозиторий с другим именем — замените `Making-Lovers-FHD-RU` в ссылках README.
 
@@ -15,7 +17,7 @@
 Вариант через сайт (проще):
 
 1. <https://github.com/new>
-2. Owner: **Rezhisser**, Repository name: **Making-Lovers-FHD-RU**.
+2. Owner: **rezhisser-developer** (отображается как Rezhisser), Repository name: **Making-Lovers-FHD-RU**.
 3. Public. **Не** ставьте галочки README, .gitignore или license — они уже есть.
 4. Create repository.
 
@@ -31,7 +33,7 @@ gh repo create Making-Lovers-FHD-RU --public --source . --remote origin --push `
 
 ```powershell
 cd E:\перевод\Rezhisser-MakingLovers-FHD-RU
-git remote add origin https://github.com/Rezhisser/Making-Lovers-FHD-RU.git
+git remote add origin https://github.com/rezhisser-developer/Making-Lovers-FHD-RU.git
 git push -u origin main
 ```
 
@@ -56,7 +58,7 @@ git log --oneline -1
 
 ### Через сайт
 
-1. Откройте `https://github.com/Rezhisser/Making-Lovers-FHD-RU/releases`.
+1. Откройте `https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/releases`.
 2. **Draft a new release**.
 3. Tag: `v1.1`, Target: `main`. Заголовок например:
    `v1.1 — Полное издание: After Story Vol.1–2 + H-сцены`.
@@ -75,7 +77,7 @@ gh release create v1.1 .\dist\Making_Lovers_RU_Patch_v1.1.zip .\dist\SHA256SUMS-
   --notes-file .\CHANGELOG.md
 ```
 
-После релиза ссылка `https://github.com/Rezhisser/Making-Lovers-FHD-RU/releases/latest`
+После релиза ссылка `https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/releases/latest`
 сразу заработает в README и руководстве Steam.
 
 ## 4. Настройки репозитория (2 минуты)
@@ -99,7 +101,7 @@ Steam → Making*Lovers CN Edition → Сообщество → Руководс
 
 ## 6. Что проверить после публикации
 
-- [ ] `https://github.com/Rezhisser/Making-Lovers-FHD-RU` открывается.
+- [ ] `https://github.com/rezhisser-developer/Making-Lovers-FHD-RU` открывается.
 - [ ] `.../releases/latest` ведёт на v1.1 и архив скачивается.
 - [ ] SHA-256 скачанного ZIP совпадает с `dist\SHA256SUMS-release.txt`.
 - [ ] В README работают ссылки на лицензию и инструкции.

@@ -6,19 +6,19 @@
 > откровенные сцены. В этом репозитории нет порнографических изображений или
 > полной игры — только код установщика, документация и текстовый патч.
 
-[![Последний релиз](https://img.shields.io/github/v/release/Rezhisser/Making-Lovers-FHD-RU?label=release)](https://github.com/Rezhisser/Making-Lovers-FHD-RU/releases/latest)
+[![Последний релиз](https://img.shields.io/github/v/release/rezhisser-developer/Making-Lovers-FHD-RU?label=release)](https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/releases/latest)
 ![Версия](https://img.shields.io/badge/версия-v1.1-blue)
 ![Платформа](https://img.shields.io/badge/Windows-10%2F11-lightgrey)
 
 **Автор адаптации:** Rezhisser  
-**Обратная связь:** [rezhisser.support@gmail.com](mailto:rezhisser.support@gmail.com) или [GitHub Issues](https://github.com/Rezhisser/Making-Lovers-FHD-RU/issues)  
-**Текущая версия:** [v1.1 «Полное издание»](https://github.com/Rezhisser/Making-Lovers-FHD-RU/releases/latest)
+**Обратная связь:** [rezhisser.support@gmail.com](mailto:rezhisser.support@gmail.com) или [GitHub Issues](https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/issues)  
+**Текущая версия:** [v1.1 «Полное издание»](https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/releases/latest)
 
 ---
 
 ## Скачать и установить
 
-1. Скачайте **[Making_Lovers_RU_Patch_v1.1.zip](https://github.com/Rezhisser/Making-Lovers-FHD-RU/releases/latest)** со страницы Releases.
+1. Скачайте **[Making_Lovers_RU_Patch_v1.1.zip](https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/releases/latest)** со страницы Releases.
 2. Сначала установите **официальный бесплатный патч HIKARI FIELD** (он добавляет After Story; без него пункт «После истории Vol.1» не работает). Инструкция и ссылки — в разделе [«Официальный патч HIKARI FIELD»](#официальный-патч-hikari-field).
 3. Распакуйте русский архив в любую папку, закройте игру и запустите `INSTALL.bat`.
 4. Запускайте игру **только через библиотеку Steam** → «Making*Lovers CN Edition» → «Играть».
@@ -34,7 +34,7 @@
 Контрольная сумма архива v1.1 (SHA-256):
 
 ```text
-290C3BDCD77E2948768D2F8876C3CB03BF6A29B1C8C8030F796FA688E3A55FB3  Making_Lovers_RU_Patch_v1.1.zip
+C18C157F4686CCAEF89E19D179355AA2479639A4C00ABB12B4BC356E08159524  Making_Lovers_RU_Patch_v1.1.zip
 ```
 
 Она также лежит в [`dist/SHA256SUMS-release.txt`](dist/SHA256SUMS-release.txt) и на странице релиза. Проверить в PowerShell:
@@ -132,7 +132,7 @@ MakingLovers_Data\ru_ui\   (папка целиком)
 
 ## Сообщить об ошибке
 
-Создайте [Issue](https://github.com/Rezhisser/Making-Lovers-FHD-RU/issues) или напишите на [rezhisser.support@gmail.com](mailto:rezhisser.support@gmail.com). Приложите:
+Создайте [Issue](https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/issues) или напишите на [rezhisser.support@gmail.com](mailto:rezhisser.support@gmail.com). Приложите:
 
 - версию патча (сейчас v1.1) и сцену/экран, где видна проблема;
 - скриншот;

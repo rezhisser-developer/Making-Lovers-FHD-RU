@@ -1,11 +1,11 @@
-Making*Lovers FHD — русская локализация v1.1 «Полное издание»
+﻿Making*Lovers FHD — русская локализация v1.1 «Полное издание»
 ================================================================
 Дата: 27.12.2026
 Для: Steam-версии Making*Lovers CN Edition (AppID 2510810), Windows.
 Разработчик адаптации: Rezhisser
-GitHub: https://github.com/Rezhisser/Making-Lovers-FHD-RU
+GitHub: https://github.com/rezhisser-developer/Making-Lovers-FHD-RU
 Обратная связь: rezhisser.support@gmail.com или GitHub Issues
-Актуальная версия: https://github.com/Rezhisser/Making-Lovers-FHD-RU/releases/latest
+Актуальная версия: https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/releases/latest
 
 Это патч перевода, а не полная игра. Нужна установленная лицензионная копия
 Making*Lovers CN Edition из Steam и официальный бесплатный патч HIKARI FIELD
