@@ -40,7 +40,7 @@ $restoredScenario = $false
 if (Test-Path -LiteralPath $scBackup) {
     Copy-Item -LiteralPath $scBackup -Destination $scenario -Force
     $h = (Get-FileHash -LiteralPath $scenario -Algorithm SHA256).Hash
-    if ($h -ne 'A2FA6F0961F99E478CADF17D6C40662206164DC8950AA4DBB3A7EFA0CB027832') { Write-Warning 'Восстановленный Scenario.dll не совпал с официальной версией 240503.' }
+    if ($h -notin @('DCEF3AFE9E50BE54967760301FDFE45FFA07090F3AE8C57419D099A5134DE8CA', 'A2FA6F0961F99E478CADF17D6C40662206164DC8950AA4DBB3A7EFA0CB027832')) { Write-Warning 'Восстановленный Scenario.dll не совпал с известными официальными версиями 240422/240503. Проверьте игру.' }
     Remove-Item -LiteralPath $scBackup -Force
     $restoredScenario = $true
 } else {

@@ -7,6 +7,8 @@ GitHub-аккаунт: `rezhisser-developer` (автор/отображаемо�
 В нём нет тяжёлых DLL: они лежат только в релизном архиве, а архив — в
 игнорируемой git папке `dist\`.
 
+Репозиторий и релиз v1.1 уже опубликованы. Версия v1.2 исправляет установщик и инструкцию (перевод тот же): запушьте новый коммит и опубликуйте отдельный Release v1.2 с новым архивом.
+
 Рекомендуемое имя публичного репозитория:
 **`rezhisser-developer/Making-Lovers-FHD-RU`**.
 Все ссылки в README и руководстве Steam уже рассчитаны на него. Если вы создадите
@@ -49,10 +51,10 @@ git remote -v
 git log --oneline -1
 ```
 
-## 3. Опубликовать GitHub Release v1.1 с ZIP-архивом
+## 3. Опубликовать GitHub Release v1.2 с ZIP-архивом
 
 Архив уже подготовлен:
-`E:\перевод\Rezhisser-MakingLovers-FHD-RU\dist\Making_Lovers_RU_Patch_v1.1.zip`
+`E:\перевод\Rezhisser-MakingLovers-FHD-RU\dist\Making_Lovers_RU_Patch_v1.2.zip`
 и его контрольная сумма:
 `dist\SHA256SUMS-release.txt`.
 
@@ -60,11 +62,11 @@ git log --oneline -1
 
 1. Откройте `https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/releases`.
 2. **Draft a new release**.
-3. Tag: `v1.1`, Target: `main`. Заголовок например:
-   `v1.1 — Полное издание: After Story Vol.1–2 + H-сцены`.
-4. В описание вставьте содержимое `CHANGELOG.md` (раздел v1.1) и обязательно
+3. Tag: `v1.2`, Target: `main`. Заголовок например:
+   `v1.2 — Полное издание: After Story Vol.1–2 + H-сцены`.
+4. В описание вставьте содержимое `CHANGELOG.md` (раздел v1.2) и обязательно
    строку SHA-256 архива из `dist\SHA256SUMS-release.txt`.
-5. Прикрепите файл `dist\Making_Lovers_RU_Patch_v1.1.zip`.
+5. Прикрепите файл `dist\Making_Lovers_RU_Patch_v1.2.zip`.
 6. Publish release. Не включайте в release официальный `ML_Steam_Patch.7z`
    HIKARI FIELD — он скачивается с их сайта.
 
@@ -72,8 +74,8 @@ git log --oneline -1
 
 ```powershell
 cd E:\перевод\Rezhisser-MakingLovers-FHD-RU
-gh release create v1.1 .\dist\Making_Lovers_RU_Patch_v1.1.zip .\dist\SHA256SUMS-release.txt `
-  --title "v1.1 — Полное издание: After Story Vol.1–2 + H-сцены" `
+gh release create v1.2 .\dist\Making_Lovers_RU_Patch_v1.2.zip .\dist\SHA256SUMS-release.txt `
+  --title "v1.2 — Полное издание: After Story Vol.1–2 + H-сцены" `
   --notes-file .\CHANGELOG.md
 ```
 
@@ -86,7 +88,7 @@ gh release create v1.1 .\dist\Making_Lovers_RU_Patch_v1.1.zip .\dist\SHA256SUMS-
 - Website можно не указывать.
 - Topics: `making-lovers`, `visual-novel`, `russian-translation`, `русский-перевод`, `steam`, `fhd`.
 - Issues включены (нужны для обратной связи).
-- About → Releases: отметьте релиз v1.1 как Latest (GitHub делает это сам, если
+- About → Releases: отметьте релиз v1.2 как Latest (GitHub делает это сам, если
   это единственный/самый новый релиз).
 - При желании закрепите репозиторий у себя в профиле.
 
@@ -102,7 +104,7 @@ Steam → Making*Lovers CN Edition → Сообщество → Руководс
 ## 6. Что проверить после публикации
 
 - [ ] `https://github.com/rezhisser-developer/Making-Lovers-FHD-RU` открывается.
-- [ ] `.../releases/latest` ведёт на v1.1 и архив скачивается.
+- [ ] `.../releases/latest` ведёт на v1.2 и архив скачивается.
 - [ ] SHA-256 скачанного ZIP совпадает с `dist\SHA256SUMS-release.txt`.
 - [ ] В README работают ссылки на лицензию и инструкции.
 - [ ] В Steam-руководстве ссылка на GitHub Releases открывается, контакты указаны.

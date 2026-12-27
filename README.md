@@ -7,23 +7,27 @@
 > полной игры — только код установщика, документация и текстовый патч.
 
 [![Последний релиз](https://img.shields.io/github/v/release/rezhisser-developer/Making-Lovers-FHD-RU?label=release)](https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/releases/latest)
-![Версия](https://img.shields.io/badge/версия-v1.1-blue)
+![Версия](https://img.shields.io/badge/версия-v1.2-blue)
 ![Платформа](https://img.shields.io/badge/Windows-10%2F11-lightgrey)
 
 **Автор адаптации:** Rezhisser  
 **Обратная связь:** [rezhisser.support@gmail.com](mailto:rezhisser.support@gmail.com) или [GitHub Issues](https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/issues)  
-**Текущая версия:** [v1.1 «Полное издание»](https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/releases/latest)
+**Текущая версия:** [v1.2 «Полное издание»](https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/releases/latest)
 
 ---
 
 ## Скачать и установить
 
-1. Скачайте **[Making_Lovers_RU_Patch_v1.1.zip](https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/releases/latest)** со страницы Releases.
-2. Сначала установите **официальный бесплатный патч HIKARI FIELD** (он добавляет After Story; без него пункт «После истории Vol.1» не работает). Инструкция и ссылки — в разделе [«Официальный патч HIKARI FIELD»](#официальный-патч-hikari-field).
-3. Распакуйте русский архив в любую папку, закройте игру и запустите `INSTALL.bat`.
+1. Скачайте **[Making_Lovers_RU_Patch_v1.2.zip](https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/releases/latest)** со страницы Releases.
+2. Сначала установите **полный официальный бесплатный патч HIKARI FIELD** `ML_Steam_Patch.7z` (он добавляет After Story; без него пункт «После истории Vol.1» не работает). Отдельное обновление 240503 **не нужно**: русский `Scenario.dll` уже собран из него. Инструкция и ссылка — в разделе [«Официальный патч HIKARI FIELD»](#официальный-патч-hikari-field).
+3. Распакуйте русский архив в **отдельную папку вне игры** (например, `Downloads`), закройте игру и запустите `INSTALL.bat` оттуда. **Не распаковывайте архив перевода в папку `Making_Lovers_FHD` перед запуском установщика.**
 4. Запускайте игру **только через библиотеку Steam** → «Making*Lovers CN Edition» → «Играть».
 
 `INSTALL.bat` сам найдёт Steam-версию, проверит официальные файлы `FD` и `Update`, сделает резервные копии `Assembly-CSharp.dll` и `Scenario.dll`, установит русские файлы и папку `ru_ui`.
+
+> **Почему нужен `INSTALL.bat`, если файлы всё равно копируются?** Это удобная обёртка, а не обязательный шаг: скрипт сам находит игру, проверяет официальные папки, создаёт резервные копии обеих DLL и правильно копирует файлы. Можно обойтись и ручным копированием — результат тот же. Если вы **вручную** заменили файлы в папке игры, установщик уже не нужен.
+>
+> **Если получили «Повреждён Scenario.dll в составе патча (SHA-256 не совпал)»** — почти наверняка `INSTALL.bat` был запущен из папки игры после распаковки архива туда. Скрипт проверял файлы самой игры как исходный архив. Перевод при этом обычно уже установлен ручной заменой: просто запустите игру. Для установки скриптом распакуйте архив в отдельную папку и запускайте `INSTALL.bat` оттуда.
 
 Если игра не найдена автоматически, откройте PowerShell в папке архива:
 
@@ -31,16 +35,16 @@
 .\install.ps1 -SteamGameDir "D:\...\steamapps\common\Making_Lovers_FHD"
 ```
 
-Контрольная сумма архива v1.1 (SHA-256):
+Контрольная сумма архива v1.2 (SHA-256):
 
 ```text
-C18C157F4686CCAEF89E19D179355AA2479639A4C00ABB12B4BC356E08159524  Making_Lovers_RU_Patch_v1.1.zip
+810E88DFC020E5F7E9E53D5F8A2113F3721A49214E5053361B640870198A1EB7  Making_Lovers_RU_Patch_v1.2.zip
 ```
 
 Она также лежит в [`dist/SHA256SUMS-release.txt`](dist/SHA256SUMS-release.txt) и на странице релиза. Проверить в PowerShell:
 
 ```powershell
-Get-FileHash .\Making_Lovers_RU_Patch_v1.1.zip -Algorithm SHA256
+Get-FileHash .\Making_Lovers_RU_Patch_v1.2.zip -Algorithm SHA256
 ```
 
 > Скрипты подписаны только исходным кодом в репозитории, без цифровой подписи разработчика, поэтому SmartScreen может показать предупреждение. Исходники установщика открыты в [`tools/`](tools). При желании можно установить вручную: заменить `MakingLovers_Data\Managed\Assembly-CSharp.dll` и `Scenario.dll`, а папку `ru_ui` скопировать рядом.
@@ -85,10 +89,10 @@ Get-FileHash .\Making_Lovers_RU_Patch_v1.1.zip -Algorithm SHA256
 
 1. **Полный патч (240422):** [ML_Steam_Patch.7z](https://down.appendingpulse.jp/dl/mak3dv97meb7/ML_Steam_Patch.7z) — 2 041 165 100 байт  
    SHA-256: `DC35D4B4D3EE1634BA2FBB6AE45A54CAEB41E1DF3A37E8ADFD8DBB1519F9935D`
-2. **Обновление (240503):** [ML_Steam_Patch_update240503.7z](https://down.appendingpulse.jp/dl/mak3dv97meb7/ML_Steam_Patch_update240503.7z) — 2 864 482 байта  
-   SHA-256: `0DA346C667BCD2924A8DF2E7BB6BCCD757A3D9D3D4A8A07968531A8DE28B424F`
 
-Порядок: распакуйте полный патч и скопируйте **всё его содержимое** (папки `FD`, `Update`, а также `MakingLovers_Data\Managed\Scenario.dll`) в ...\steamapps\common\Making_Lovers_FHD\; затем распакуйте обновление и замените его `Scenario.dll` поверх первого. Официальные архивы в наш релиз не входят из-за размера (~2 ГБ).
+Распакуйте полный патч и скопируйте **всё его содержимое** (папки `FD`, `Update`, а также `MakingLovers_Data\Managed\Scenario.dll`) в ...\steamapps\common\Making_Lovers_FHD\. Официальные архивы в наш релиз не входят из-за размера (~2 ГБ).
+
+**Отдельное обновление `ML_Steam_Patch_update240503.7z` не требуется.** Оно меняет только `Scenario.dll`; наш русский `Scenario.dll` уже собран на основе версии 240503 и при установке русского патча заменяет и старый, и обновлённый официальный файл. Если вы по инструкции издателя уже ставили обновление 240503 до русского патча — это тоже нормально.
 
 ---
 
@@ -118,12 +122,12 @@ MakingLovers_Data\ru_ui\   (папка целиком)
 - `MakingLovers_Data\Managed\Scenario.dll` — русский текст официального обновления и After Story. Заменены только строки; японский первый компонент оставлен для озвучки/якорей, русский записан в слоты перевода.
 - `MakingLovers_Data\ru_ui\` — 447 PNG, которые загрузчик подменяет только в оперативной памяти. Оригинальные `.assets` не перепаковываются.
 - Достижения и сохранения не изменяются. При запуске через Steam достижения выдаются штатно. Сохранения: `Документах\SMEE\MakingLovers\SaveData`.
-- После проверки целостности Steam или обновления игры запустите `INSTALL.bat` заново. Папки `FD` и `Update` при проверке остаются на месте; если Steam вернул оригинальную `Scenario.dll`, установщик снова поставит русскую (требуется официальная версия 240503).
+- После проверки целостности Steam или обновления игры запустите `INSTALL.bat` заново из отдельной папки с распакованным русским архивом. Папки `FD` и `Update` при проверке остаются на месте; если Steam вернул оригинальную `Scenario.dll`, установщик снова поставит русскую. Конкретная версия официального `Scenario.dll` не важна — установщик сохранит его в резервную копию (240422 или 240503) и заменит.
 
 ## Совместимость и известные ограничения
 
 - Только **Windows**, Steam-версия **Making*Lovers CN Edition, AppID 2510810**.
-- Нужны лицензионная игра и официальный патч HIKARI FIELD (240422 + обновление 240503).
+- Нужны лицензионная игра и полный официальный патч HIKARI FIELD `ML_Steam_Patch.7z` (240422). Отдельное обновление 240503 не требуется.
 - Другие игры серии, `Making*Lovers: First Blush` и отдельное английское издание `After Stories` (AppID 2093420) в патч не входят.
 - Перевод неофициальный, любительский. Zesshou 1.0.1 — не профессиональная вычитка; 763 старые реплики основной истории были машинно переведены Google Translate, 118 — вручную. Новые 6 626 реплик переведены большой языковой моделью с единым глоссарием имён (Ако, Карен, Маширо, Рейна, Саки, Какэру, Кадзума) и контекстом сцен; это выше по качеству, чем прежний машинный перевод, но не заменяет вычитку носителем. Возможны мелкие стилистические отличия между старым и новым переводом.
 - Имена/названия и взрослые сцены сохранены в оригинальном смысле; контент не цензурировался.
@@ -134,7 +138,7 @@ MakingLovers_Data\ru_ui\   (папка целиком)
 
 Создайте [Issue](https://github.com/rezhisser-developer/Making-Lovers-FHD-RU/issues) или напишите на [rezhisser.support@gmail.com](mailto:rezhisser.support@gmail.com). Приложите:
 
-- версию патча (сейчас v1.1) и сцену/экран, где видна проблема;
+- версию патча (сейчас v1.2) и сцену/экран, где видна проблема;
 - скриншот;
 - `%USERPROFILE%\AppData\LocalLow\HikariField\MakingLovers\Player.log`;
 - проверили ли целостность Steam и официальный патч установлен ли.
